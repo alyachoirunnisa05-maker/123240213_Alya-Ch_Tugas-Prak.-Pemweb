@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> <!-- nyambungin ke bootstrap -->
+    </body>
+    <title>Document</title>
+</head>
+<body>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> <!-- nyambungin ke bootstrap -->
+    <nav class="navbar navbar-expand navbar-dark bg-dark" aria-label="Second navbar example"> <div class="container-fluid"> <img style="width: 30px ; margin-right: 10px ; margin-left: 150px;" src="Screenshot 2025-09-19 215111.png" alt=""> 
+        <a class="navbar-brand" href="index.html">Speda</a> <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample02" aria-controls="navbarsExample02" aria-expanded="false" aria-label="Toggle navigation"> 
+            <span class="navbar-toggler-icon"></span> </button> <div class="collapse navbar-collapse" id="navbarsExample02"> <ul class="navbar-nav me-auto"> <li class="nav-item"> <a class="nav-link active" aria-current="page" href="#">Home</a> </li> 
+                <li class="nav-item"> <a class="nav-link" href="tambah.html"href="#">Tambah Mahasiswa</a> </li> </ul>  </div> </div> </nav>
+    <h1 style="margin-left: 150px;" >Daftar Mahasiswa </h1>
+
+    <div id="modal" class="modal fade">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Hapus Data</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Apakah anda yakin mengapus data Mahasiswa?</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+         <button type="button" class="btn btn-danger">Hapus</button></td>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    <nav class="navbar bg-body-tertiary">
+        <div style="margin-left: 130px;" class="container-fluid">
+            <form style="width: 80vw;" class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-outline-success" type="submit">Cari</button> 
+            </form>
+        </div>
+    </nav>
+
+    <div style= "padding: 0 10vw 0 10vw;"> 
+    <table class="table table-dark table-striped-columns" >
+    <thead>
+    <tr>
+      <th scope="col">NO</th>
+      <th scope="col">NIM</th>
+      <th scope="col">Nama</th>
+      <th scope="col">Jenis Kelamin</th>
+      <th scope="col">Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>123240123</td>
+      <td>Aji</td>
+      <td>Laki - Laki</td>
+      <td><button type="button" class="btn btn-primary">Update</button> <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#modal" d>Delete</button></td>
+
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>123240085</td>
+      <td>Shafiq</td>
+      <td>Laki - Laki</td>
+      <td><button type="button" class="btn btn-primary">Update</button> <button type="button" class="btn btn-danger">Delete</button></td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>123240213 </td>
+      <td>Alya</td>
+      <td>Perempuan</td>
+      <td><button type="button" class="btn btn-primary">Update</button> <button type="button" class="btn btn-danger">Delete</button></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</body>
+</html>
